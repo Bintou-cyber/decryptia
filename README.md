@@ -4,6 +4,8 @@ Projet sur la cryptographie.
 
 ## Installation
 ```bash
+git clone https://gitlab.esiea.fr/bintou.fane/decryptia.git
+cd decryptia
 python3 -m venv .venv
 source .venv/bin/activate
 pip install numpy matplotlib
